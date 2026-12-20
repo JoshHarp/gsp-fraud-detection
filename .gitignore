@@ -1,0 +1,18 @@
+# Local data, per-run outputs, environments, credentials, and caches
+data/
+results/gsp_*/
+results/gnn_*/
+sparkov_consolidated_results/
+sparkov_gae_fixed_split_uncertainty_results.csv
+sparkov_gae_fixed_split_uncertainty_best_results.csv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+*.log
+.DS_Store
+.idea/
+.ipynb_checkpoints/
